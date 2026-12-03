@@ -1,5 +1,5 @@
-# 💫 About Me
-# 💫 About Me:<br><br>I am Manoj Kumar B, a passionate and dedicated Computer Science Engineering (CSE) student at T. John Institute of Technology.<br>I am enthusiastic about Data Analytics, technology, and problem-solving. I enjoy working with data, discovering meaningful insights, and <br>creating interactive dashboards. I am continuously improving my skills in SQL, Python, Excel, and Power BI while exploring data visualization and <br>business intelligence.<br>I aspire to build a successful career as a Data Analyst and use data-driven insights to solve real-world problems.
+# 💫 About Me:
+👋 Hi, I'm Manoj Kumar B<br><br>💫 About Me<br><br>I am Manoj Kumar B, a passionate and dedicated Computer Science Engineering (CSE) student at T. John Institute of Technology.<br>I am enthusiastic about Data Analytics, technology, and problem-solving. I enjoy working with data, discovering meaningful insights, and creating interactive dashboards.<br>I am continuously improving my skills in SQL, Python, Excel, and Power BI while exploring data visualization and business intelligence.<br>My goal is to build a successful career as a Data Analyst and use data-driven insights to solve real-world problems.
 
 
 ## 🌐 Socials:
@@ -11,12 +11,6 @@
 ![](https://github-readme-stats.shion.dev/api?username=ManojKumarB17&theme=blueberry&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=ManojKumarB17&theme=blueberry&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=ManojKumarB17&theme=blueberry&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=ManojKumarB17&limit=5&theme=cobalt&combine_all_yearly_contributions=true)
 
 ---
 [![](https://komarev.com/ghpvc/?username=ManojKumarB17&icon=0&color=2)](https://visitcount.itsvg.in)
